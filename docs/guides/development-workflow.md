@@ -1,6 +1,6 @@
 ---
 description: "The FastReact development loop: make changes across database, backend, and frontend, regenerate the API client, and run tests and linters."
-keywords: "fastreact workflow, development loop, sqitch, api client generation, pytest, vitest, hot reload"
+keywords: "fastreact workflow, development loop, sqitch, api client generation, pytest, hot reload"
 ---
 
 # Development Workflow
@@ -39,7 +39,7 @@ cd frontend
 npm run generate    # regenerate the API client (backend must be running)
 npm run format      # Prettier
 npm run check       # type checking
-npm run test        # tests (also test:unit / test:e2e)
+npm run lint        # Prettier check + ESLint
 npm run dev         # dev server (hot reload)
 ```
 
