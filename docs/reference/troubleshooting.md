@@ -98,11 +98,13 @@ Revert to a safe point and redeploy:
 
 **"CORS error" in browser console**
 
-Add your frontend URL to CORS settings in `backend/.env`:
+The API accepts the origin of `FS_BASE_WEB_URL` (and, in `dev`, ports 5173 and 4173). Check that `FS_BASE_WEB_URL` matches the address in your browser's bar, scheme and port included, and that `FS_ENVIRONMENT=dev` is set locally. For any other origin, add it to `FS_CORS_ORIGINS` in `backend/.env`:
 
 ```bash
-FS_CORS_ORIGINS="http://localhost:5173,http://localhost:4173"
+FS_CORS_ORIGINS="https://acme.com,https://www.acme.com"
 ```
+
+See [Configuration](configuration.md#environment).
 
 **Google OAuth redirect fails**
 
